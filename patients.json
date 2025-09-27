@@ -1,0 +1,12 @@
+{
+ "P006": {
+  "name": "Swaraj",
+  "city": "Latur",
+  "age": 35,
+  "gender": "male",
+  "height": 1.7,
+  "weight": 59.0,
+  "bmi": 20.42,
+  "verdict": "Normal weight"
+ }
+}

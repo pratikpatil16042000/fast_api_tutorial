@@ -1,0 +1,10 @@
+# Core
+fastapi==0.116.2            # stable minor version for FastAPI :contentReference[oaicite:0]{index=0}  
+uvicorn[standard]==0.22.0   # a stable Uvicorn version (with standard extras)  
+pydantic==2.8.0              # Pydantic v2.x series, latest safe in that major series  
+
+# Optional / Common support
+# python-dotenv==1.0.0        # for loading .env files (if you use it)  
+# sqlalchemy==2.0.35          # if you use SQLAlchemy as ORM  
+# alembic==1.13.2             # for database migrations  
+# psycopg2-binary==2.9.9      # PostgreSQL driver (if using Postgres)  
